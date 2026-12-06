@@ -1,0 +1,1192 @@
+Age,Gender,Maritalstatus,Job_Satisfaction,Work_Live_Balance,Attrition_Standard
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Very satisfied,Difficult,1
+31 to 40,Female,Single,Very satisfied,Easy,0
+31 to 40,Female,Married,Very satisfied,Easy,1
+41 to 50,Female,Married,Not satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Easy,0
+41 to 50,Female,Single,Satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+51 to 60,Female,Married,Very satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Easy,1
+21 to 30,Female,Married,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Difficult,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,0
+21 to 30,Male,Married,Not satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Single,Not satisfied,Difficult,0
+41 to 50,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Married,Not satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Very satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Very satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Male,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Easy,1
+31 to 40,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Not satisfied,Medium,1
+41 to 50,Male,Married,Very satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,0
+31 to 40,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+51 to 60,Female,Married,Satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,0
+31 to 40,Female,Single,Not satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Single,Satisfied,Difficult,0
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Easy,1
+31 to 40,Female,Single,Not satisfied,Difficult,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Female,Married,Not satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Difficult,1
+31 to 40,Female,Married,Satisfied,Easy,1
+21 to 30,Male,Married,Not satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+41 to 50,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Easy,1
+21 to 30,Male,Married,Not satisfied,Easy,1
+21 to 30,Female,Married,Not satisfied,Easy,1
+31 to 40,Female,Single,Not satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Difficult,1
+51 to 60,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Difficult,0
+31 to 40,Male,Married,Very satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Female,Single,Not satisfied,Difficult,1
+31 to 40,Female,Single,Satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Not satisfied,Difficult,1
+21 to 30,Female,Single,Very satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+31 to 40,Male,Married,Satisfied,Medium,0
+51 to 60,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Difficult,0
+31 to 40,Female,Single,Very satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Difficult,1
+31 to 40,Male,Single,Not satisfied,Difficult,1
+21 to 30,Female,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,1
+31 to 40,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Very satisfied,Easy,1
+31 to 40,Female,Married,Not satisfied,Difficult,1
+51 to 60,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Easy,1
+31 to 40,Female,Single,Satisfied,Difficult,1
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Very satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+51 to 60,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Easy,1
+31 to 40,Male,Single,Very satisfied,Medium,1
+51 to 60,Female,Married,Satisfied,Difficult,0
+41 to 50,Female,Married,Satisfied,Medium,1
+51 to 60,Female,Married,Satisfied,Easy,1
+31 to 40,Male,Married,Very satisfied,Difficult,1
+31 to 40,Female,Single,Not satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Married,Not satisfied,Medium,1
+21 to 30,Male,Married,Very satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,0
+51 to 60,Male,Married,Very satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Difficult,1
+21 to 30,Female,Married,Not satisfied,Difficult,0
+41 to 50,Male,Married,Very satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Medium,1
+41 to 50,Female,Single,Not satisfied,Medium,1
+41 to 50,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Female,Single,Very satisfied,Easy,1
+21 to 30,Female,Single,Very satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Not satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+31 to 40,Female,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+31 to 40,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Difficult,0
+31 to 40,Female,Married,Not satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+41 to 50,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+31 to 40,Male,Single,Not satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,0
+31 to 40,Female,Single,Satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+31 to 40,Female,Married,Satisfied,Difficult,0
+41 to 50,Female,Married,Very satisfied,Easy,1
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Female,Married,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,0
+31 to 40,Female,Married,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Medium,1
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Easy,1
+21 to 30,Female,Single,Very satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Very satisfied,Easy,0
+41 to 50,Female,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,1
+31 to 40,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Married,Not satisfied,Difficult,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Difficult,1
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Easy,0
+31 to 40,Female,Married,Not satisfied,Difficult,0
+41 to 50,Male,Married,Satisfied,Easy,1
+51 to 60,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+31 to 40,Female,Single,Satisfied,Easy,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Difficult,1
+51 to 60,Female,Married,Satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Easy,0
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Difficult,1
+21 to 30,Male,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,0
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Female,Single,Very satisfied,Easy,0
+31 to 40,Female,Married,Not satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Easy,1
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+41 to 50,Female,Married,Not satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Easy,1
+31 to 40,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Single,Satisfied,Easy,1
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Easy,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+31 to 40,Female,Single,Satisfied,Easy,0
+31 to 40,Female,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Easy,1
+41 to 50,Male,Married,Not satisfied,Difficult,1
+41 to 50,Male,Married,Very satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Very satisfied,Medium,0
+41 to 50,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Very satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Single,Satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Divorced,Very satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Not satisfied,Medium,1
+41 to 50,Female,Married,Very satisfied,Easy,0
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+41 to 50,Female,Divorced,Satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Divorced,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Difficult,0
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Very satisfied,Medium,0
+41 to 50,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+41 to 50,Male,Married,Not satisfied,Difficult,1
+21 to 30,Male,Married,Not satisfied,Medium,1
+41 to 50,Male,Divorced,Very satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Medium,1
+41 to 50,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Difficult,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Easy,0
+21 to 30,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Male,Single,Satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Easy,0
+41 to 50,Male,Divorced,Satisfied,Difficult,1
+21 to 30,Female,Married,Very satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Single,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+41 to 50,Male,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,0
+21 to 30,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Single,Very satisfied,Easy,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Easy,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,1
+31 to 40,Female,Married,Very satisfied,Easy,0
+41 to 50,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Not satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Easy,0
+41 to 50,Male,Married,Very satisfied,Difficult,1
+21 to 30,Female,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+41 to 50,Male,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Easy,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+51 to 60,Male,Married,Very satisfied,Medium,0
+41 to 50,Male,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Difficult,0
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Divorced,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Difficult,0
+41 to 50,Male,Married,Very satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Very satisfied,Easy,0
+41 to 50,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Male,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Easy,0
+21 to 30,Male,Divorced,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Male,Married,Not satisfied,Difficult,0
+21 to 30,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Difficult,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Not satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Divorced,Not satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Very satisfied,Medium,0
+41 to 50,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Difficult,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+41 to 50,Male,Married,Not satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Not satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Medium,0
+51 to 60,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Divorced,Satisfied,Easy,1
+21 to 30,Male,Single,Satisfied,Difficult,0
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+31 to 40,Male,Divorced,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Not satisfied,Easy,0
+31 to 40,Female,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Difficult,0
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Male,Single,Satisfied,Medium,0
+41 to 50,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Divorced,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Easy,0
+41 to 50,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Divorced,Not satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Difficult,1
+31 to 40,Male,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Medium,1
+41 to 50,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Married,Satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Difficult,0
+41 to 50,Male,Married,Very satisfied,Easy,0
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Difficult,0
+41 to 50,Male,Married,Very satisfied,Easy,0
+41 to 50,Male,Married,Satisfied,Easy,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Not satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Difficult,0
+41 to 50,Male,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Not satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+41 to 50,Male,Married,Not satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,0
+31 to 40,Male,Married,Not satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Difficult,0
+41 to 50,Female,Divorced,Very satisfied,Easy,0
+31 to 40,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Divorced,Satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Difficult,0
+21 to 30,Female,Married,Not satisfied,Difficult,0
+31 to 40,Male,Divorced,Not satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Very satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Easy,0
+31 to 40,Male,Married,Not satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Very satisfied,Difficult,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Easy,0
+31 to 40,Male,Single,Not satisfied,Difficult,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Divorced,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Married,Very satisfied,Easy,0
+31 to 40,Female,Married,Not satisfied,Difficult,0
+31 to 40,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Difficult,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Divorced,Not satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Easy,1
+41 to 50,Male,Married,Very satisfied,Easy,1
+31 to 40,Male,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Easy,1
+31 to 40,Male,Married,Very satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Difficult,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Not satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Divorced,Satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Easy,0
+41 to 50,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Not satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+41 to 50,Female,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Divorced,Very satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Difficult,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Divorced,Satisfied,Medium,1
+21 to 30,Female,Single,Very satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Single,Not satisfied,Easy,1
+31 to 40,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Easy,0
+31 to 40,Female,Divorced,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Not satisfied,Easy,1
+41 to 50,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,1
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+31 to 40,Male,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Single,Satisfied,Difficult,0
+21 to 30,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Very satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Single,Very satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Very satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Married,Very satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Difficult,0
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Divorced,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Difficult,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Difficult,0
+31 to 40,Male,Single,Satisfied,Easy,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Very satisfied,Medium,0
+31 to 40,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Difficult,0
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Married,Not satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Easy,1
+31 to 40,Male,Married,Not satisfied,Difficult,0
+21 to 30,Female,Single,Very satisfied,Difficult,0
+31 to 40,Male,Married,Satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Difficult,0
+31 to 40,Female,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Easy,1
+21 to 30,Male,Married,Satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Difficult,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Easy,0
+41 to 50,Female,Married,Satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,1
+31 to 40,Female,Single,Not satisfied,Difficult,0
+21 to 30,Male,Married,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Difficult,0
+21 to 30,Female,Single,Satisfied,Easy,1
+21 to 30,Female,Single,Not satisfied,Easy,1
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+41 to 50,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Very satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Difficult,0
+31 to 40,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Not satisfied,Easy,1
+21 to 30,Male,Single,Satisfied,Difficult,1
+21 to 30,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Married,Not satisfied,Easy,1
+31 to 40,Female,Divorced,Very satisfied,Difficult,0
+31 to 40,Female,Single,Very satisfied,Difficult,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Difficult,0
+21 to 30,Male,Single,Not satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,0
+41 to 50,Male,Married,Very satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Difficult,1
+41 to 50,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,0
+31 to 40,Female,Single,Not satisfied,Medium,1
+41 to 50,Female,Divorced,Not satisfied,Easy,1
+31 to 40,Female,Married,Satisfied,Difficult,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Married,Satisfied,Easy,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+21 to 30,Male,Single,Not satisfied,Difficult,0
+31 to 40,Male,Single,Very satisfied,Medium,1
+21 to 30,Male,Single,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,1
+21 to 30,Male,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,1
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Male,Married,Satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Difficult,1
+31 to 40,Female,Married,Satisfied,Easy,0
+21 to 30,Female,Married,Not satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Medium,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+21 to 30,Female,Married,Not satisfied,Medium,1
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Very satisfied,Medium,1
+31 to 40,Male,Married,Not satisfied,Difficult,1
+41 to 50,Male,Married,Not satisfied,Difficult,1
+31 to 40,Male,Married,Not satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+31 to 40,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Difficult,1
+41 to 50,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Medium,1
+41 to 50,Male,Married,Very satisfied,Easy,0
+21 to 30,Female,Single,Very satisfied,Difficult,1
+21 to 30,Male,Single,Very satisfied,Medium,1
+31 to 40,Male,Single,Very satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+41 to 50,Female,Single,Very satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Difficult,1
+31 to 40,Female,Divorced,Very satisfied,Medium,0
+31 to 40,Male,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Easy,1
+41 to 50,Female,Married,Satisfied,Difficult,0
+31 to 40,Female,Married,Very satisfied,Medium,1
+41 to 50,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Very satisfied,Easy,1
+41 to 50,Female,Married,Very satisfied,Easy,1
+21 to 30,Female,Married,Satisfied,Difficult,1
+41 to 50,Female,Married,Not satisfied,Medium,0
+31 to 40,Female,Married,Very satisfied,Easy,0
+31 to 40,Male,Married,Satisfied,Easy,0
+21 to 30,Female,Married,Very satisfied,Easy,1
+31 to 40,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Medium,1
+41 to 50,Male,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Difficult,0
+21 to 30,Female,Married,Satisfied,Difficult,1
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Single,Not satisfied,Easy,0
+21 to 30,Male,Married,Not satisfied,Easy,0
+31 to 40,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Very satisfied,Easy,1
+31 to 40,Female,Married,Very satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
+41 to 50,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Not satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Male,Single,Not satisfied,Medium,1
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Not satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+21 to 30,Female,Single,Satisfied,Medium,0
+31 to 40,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Single,Not satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Easy,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Easy,0
+21 to 30,Female,Single,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,0
+31 to 40,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Very satisfied,Easy,0
+21 to 30,Male,Single,Very satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Female,Married,Satisfied,Medium,0
+21 to 30,Male,Single,Satisfied,Medium,1
+31 to 40,Female,Married,Not satisfied,Medium,1
+21 to 30,Female,Single,Satisfied,Medium,0
